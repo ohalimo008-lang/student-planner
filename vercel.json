@@ -1,0 +1,11 @@
+{
+  "buildCommand": "echo prebuilt",
+  "outputDirectory": "build/web",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
